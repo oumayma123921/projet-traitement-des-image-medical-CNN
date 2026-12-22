@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   
+    <meta charset="UTF-8">
+    <title>Prédiction traitement médical</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+       
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: url('/static/image/med1.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .overlay {
+            min-height: 100vh;
+            background-color: rgba(24, 135, 137, 0.2);
+            padding: 60px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            position: relative;
+        }
+
+        .form-card {
+            background-color: rgba(197, 220, 245, 0.3);
+
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            transition: filter 0.3s ease, opacity 0.3s ease;
+        }
+
+        .blurred {
+            filter: blur(5px);
+            pointer-events: none;
+            user-select: none;
+            opacity: 0.6;
+        }
+
+        .result-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:rgba(197, 220, 245, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 90%;
+    z-index: 10;
+    text-align: center;
+}
+
+        h1 {
+            color:white;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        h2{
+            color:rgb(11, 10, 10);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        label {
+            font-weight: 600;
+            color: #222;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            resize: vertical;
+            margin-top: 5px;
+            margin-bottom: 20px;
+            font-family: inherit;
+        }
+
+        input[type="file"] {
+            margin-top: 5px;
+            margin-bottom: 20px;
+        }
+
+        button[type="submit"] {
+           
+            background-color: #b6babf;
+            color:  #4288d4;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #4288d4;
+            color: #b6babf;
+        }
+
+        p {
+            font-size: 18px;
+            color: #222;
+            margin-top: 15px;
+            line-height: 1.5;
+        }
+
+        p.error {
+            color: red;
+            font-weight: 600;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Style pour la sélection choix */
+        .choice-container {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .choice-container label {
+            cursor: pointer;
+            font-weight: 600;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="form-card {% if treatment %}blurred{% endif %}">
+            <h1>Prédiction traitement médical</h1>
+
+            <form method="POST" enctype="multipart/form-data" id="predict-form">
+                <div class="choice-container">
+                    <label>
+                        <input type="radio" name="inputType" value="text" checked>
+                        Texte
+                    </label>
+                    <label>
+                        <input type="radio" name="inputType" value="image">
+                        Image
+                    </label>
+                </div>
+
+                <!-- Zone texte -->
+                <div id="text-input-container">
+                    <label for="description">Description (texte) :</label><br>
+                    <textarea name="description" id="description" rows="4" cols="50" placeholder="Entrez la description ici...">{{ request.form.description }}</textarea><br>
+                </div>
+
+                <!-- Zone image -->
+                <div id="image-input-container" style="display:none;">
+                    <label for="image">Upload image :</label><br>
+                    <input type="file" name="image" id="image" accept="image/*"><br>
+                    <div id="image-preview" style="margin-top:15px; max-width:100%;"></div>
+                </div>
+
+                <button type="submit">Prédire</button>
+            </form>
+        </div>
+
+        {% if treatment %}
+        <div class="result-overlay">
+            <h2 style="color: aliceblue;">Traitement prédit :</h2>
+            <p >{{ treatment }}</p>
+        </div>
+         
+        {% endif %}
+
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+    </div>
+
+    <script>
+        const radioInputs = document.querySelectorAll('input[name="inputType"]');
+        const textContainer = document.getElementById('text-input-container');
+        const imageContainer = document.getElementById('image-input-container');
+        const textarea = document.getElementById('description');
+        const inputImage = document.getElementById('image');
+        const imagePreview = document.getElementById('image-preview');
+
+        // Fonction pour gérer l'affichage des champs selon choix
+        function toggleInputFields() {
+            const selected = document.querySelector('input[name="inputType"]:checked').value;
+            if (selected === 'text') {
+                textContainer.style.display = 'block';
+                imageContainer.style.display = 'none';
+
+                // Vide le champ image + preview
+                inputImage.value = '';
+                imagePreview.innerHTML = '';
+            } else if (selected === 'image') {
+                textContainer.style.display = 'none';
+                imageContainer.style.display = 'block';
+
+                // Vide le textarea
+                textarea.value = '';
+            }
+        }
+
+        // Ecoute les changements sur les radios
+        radioInputs.forEach(radio => {
+            radio.addEventListener('change', toggleInputFields);
+        });
+
+        // Appel initial au chargement pour s'assurer que le bon champ est affiché
+        toggleInputFields();
+
+        // Preview image uploadée
+        inputImage.addEventListener('change', function() {
+            imagePreview.innerHTML = ''; // Vide l'ancien aperçu
+            const file = this.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.style.maxWidth = '100%';
+                    img.style.borderRadius = '10px';
+                    img.style.boxShadow = '0 4px 12px rgba(0,0,0,0.3)';
+                    imagePreview.appendChild(img);
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Validation formulaire côté client pour s'assurer qu'un champ est rempli (optionnel ici car radio force choix)
+        const form = document.getElementById('predict-form');
+        form.addEventListener('submit', function(e) {
+            const selected = document.querySelector('input[name="inputType"]:checked').value;
+            if (selected === 'text') {
+                if (textarea.value.trim() === '') {
+                    e.preventDefault();
+                    alert('Veuillez entrer une description texte.');
+                }
+            } else if (selected === 'image') {
+                if (inputImage.files.length === 0) {
+                    e.preventDefault();
+                    alert('Veuillez uploader une image.');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

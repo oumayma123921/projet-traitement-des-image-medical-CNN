@@ -1,0 +1,170 @@
+Antibiotiques ou antiviraux.
+Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Antibiotiques ou antiviraux. | Antibiotiques, repos. | Drainage thoracique.
+Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie.
+Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie. | Drainage thoracique.
+Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie. | Surveillance ou biopsie.
+Antibiotiques ou antiviraux. | Drainage thoracique.
+Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Antibiotiques ou antiviraux. | Surveillance ou biopsie. | Traitement de la cause.
+Antibiotiques ou antiviraux. | Traitement de la cause.
+Antibiotiques ou antiviraux. | Traitement de la cause. | Drainage thoracique.
+Antibiotiques, antipyrétiques.
+Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux.
+Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie.
+Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie. | Traitement de la cause.
+Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Antibiotiques, antipyrétiques. | Antifibrotiques, corticostéroïdes.
+Antibiotiques, antipyrétiques. | Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Antibiotiques, antipyrétiques. | Antifibrotiques, corticostéroïdes. | Surveillance ou biopsie.
+Antibiotiques, antipyrétiques. | Chirurgie, chimiothérapie.
+Antibiotiques, antipyrétiques. | Chirurgie, chimiothérapie. | Surveillance ou biopsie. | Drainage thoracique.
+Antibiotiques, antipyrétiques. | Diurétiques, oxygène.
+Antibiotiques, antipyrétiques. | Diurétiques, oxygène. | Ponction, antibiotiques. | Drainage thoracique.
+Antibiotiques, antipyrétiques. | Drainage thoracique.
+Antibiotiques, antipyrétiques. | Ponction, antibiotiques.
+Antibiotiques, antipyrétiques. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Antibiotiques, antipyrétiques. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie.
+Antibiotiques, antipyrétiques. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Antibiotiques, antipyrétiques. | Surveillance ou biopsie. | Traitement de la cause.
+Antibiotiques, antipyrétiques. | Traitement de la cause.
+Antibiotiques, repos.
+Antifibrotiques, corticostéroïdes.
+Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux.
+Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux. | Surveillance ou biopsie. | Antibiotiques, repos.
+Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux. | Traitement de la cause.
+Antifibrotiques, corticostéroïdes. | Antibiotiques, repos.
+Antifibrotiques, corticostéroïdes. | Chirurgie, chimiothérapie.
+Antifibrotiques, corticostéroïdes. | Surveillance ou biopsie.
+Antifibrotiques, corticostéroïdes. | Surveillance ou biopsie. | Traitement de la cause.
+Antifibrotiques, corticostéroïdes. | Traitement de la cause.
+Aucun traitement requis.
+Bronchodilatateurs, oxygène.
+Bronchodilatateurs, oxygène. | Antibiotiques ou antiviraux.
+Bronchodilatateurs, oxygène. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Bronchodilatateurs, oxygène. | Antibiotiques ou antiviraux. | Traitement de la cause. | Drainage thoracique.
+Bronchodilatateurs, oxygène. | Chirurgie, chimiothérapie.
+Bronchodilatateurs, oxygène. | Chirurgie, chimiothérapie. | Drainage thoracique.
+Bronchodilatateurs, oxygène. | Drainage thoracique.
+Chirurgie si nécessaire.
+Chirurgie si nécessaire. | Antibiotiques ou antiviraux.
+Chirurgie si nécessaire. | Chirurgie, chimiothérapie.
+Chirurgie, chimiothérapie.
+Chirurgie, chimiothérapie. | Drainage thoracique.
+Chirurgie, chimiothérapie. | Surveillance ou biopsie.
+Chirurgie, chimiothérapie. | Traitement de la cause.
+Diurétiques, bêta-bloquants.
+Diurétiques, bêta-bloquants. | Antibiotiques ou antiviraux.
+Diurétiques, bêta-bloquants. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie. | Surveillance ou biopsie.
+Diurétiques, bêta-bloquants. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Diurétiques, bêta-bloquants. | Antibiotiques ou antiviraux. | Surveillance ou biopsie. | Antibiotiques, repos.
+Diurétiques, bêta-bloquants. | Antibiotiques, antipyrétiques.
+Diurétiques, bêta-bloquants. | Antibiotiques, antipyrétiques. | Diurétiques, oxygène. | Ponction, antibiotiques.
+Diurétiques, bêta-bloquants. | Antifibrotiques, corticostéroïdes.
+Diurétiques, bêta-bloquants. | Bronchodilatateurs, oxygène.
+Diurétiques, bêta-bloquants. | Bronchodilatateurs, oxygène. | Drainage thoracique.
+Diurétiques, bêta-bloquants. | Chirurgie si nécessaire.
+Diurétiques, bêta-bloquants. | Chirurgie, chimiothérapie. | Traitement de la cause.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Antibiotiques ou antiviraux.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Ponction, antibiotiques.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Diurétiques, bêta-bloquants. | Diurétiques, oxygène. | Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Antibiotiques, repos.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes. | Traitement de la cause. | Drainage thoracique.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Bronchodilatateurs, oxygène. | Chirurgie, chimiothérapie.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Chirurgie si nécessaire.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Chirurgie, chimiothérapie.
+Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Traitement de la cause.
+Diurétiques, bêta-bloquants. | Surveillance ou biopsie.
+Diurétiques, bêta-bloquants. | Traitement de la cause.
+Diurétiques, oxygène.
+Diurétiques, oxygène. | Antibiotiques ou antiviraux.
+Diurétiques, oxygène. | Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Diurétiques, oxygène. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Diurétiques, oxygène. | Antibiotiques ou antiviraux. | Traitement de la cause.
+Diurétiques, oxygène. | Ponction, antibiotiques.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Traitement de la cause. | Antibiotiques, repos.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques, repos.
+Diurétiques, oxygène. | Ponction, antibiotiques. | Surveillance ou biopsie. | Antibiotiques, repos.
+Drainage thoracique.
+Kinésithérapie, bronchodilatateurs.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Antibiotiques, repos.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques ou antiviraux. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, antipyrétiques.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, antipyrétiques. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, antipyrétiques. | Diurétiques, oxygène. | Antibiotiques, repos.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, antipyrétiques. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, antipyrétiques. | Ponction, antibiotiques. | Chirurgie, chimiothérapie. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Antibiotiques, repos.
+Kinésithérapie, bronchodilatateurs. | Antifibrotiques, corticostéroïdes.
+Kinésithérapie, bronchodilatateurs. | Bronchodilatateurs, oxygène.
+Kinésithérapie, bronchodilatateurs. | Bronchodilatateurs, oxygène. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Chirurgie, chimiothérapie.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Antibiotiques, antipyrétiques. | Ponction, antibiotiques.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Antifibrotiques, corticostéroïdes.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Bronchodilatateurs, oxygène. | Chirurgie, chimiothérapie. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Ponction, antibiotiques.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, bêta-bloquants. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, oxygène. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, oxygène. | Chirurgie, chimiothérapie.
+Kinésithérapie, bronchodilatateurs. | Diurétiques, oxygène. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Bronchodilatateurs, oxygène. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Chirurgie, chimiothérapie.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Drainage thoracique.
+Kinésithérapie, bronchodilatateurs. | Ponction, antibiotiques. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Surveillance ou biopsie.
+Kinésithérapie, bronchodilatateurs. | Surveillance ou biopsie. | Traitement de la cause.
+Kinésithérapie, bronchodilatateurs. | Traitement de la cause.
+Ponction, antibiotiques.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Chirurgie, chimiothérapie.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Surveillance ou biopsie. | Traitement de la cause.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Traitement de la cause.
+Ponction, antibiotiques. | Antibiotiques ou antiviraux. | Traitement de la cause. | Antibiotiques, repos.
+Ponction, antibiotiques. | Antibiotiques, repos.
+Ponction, antibiotiques. | Antibiotiques, repos. | Drainage thoracique.
+Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes.
+Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes. | Antibiotiques ou antiviraux.
+Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes. | Chirurgie, chimiothérapie. | Surveillance ou biopsie. | Traitement de la cause.
+Ponction, antibiotiques. | Antifibrotiques, corticostéroïdes. | Surveillance ou biopsie. | Traitement de la cause.
+Ponction, antibiotiques. | Bronchodilatateurs, oxygène.
+Ponction, antibiotiques. | Bronchodilatateurs, oxygène. | Antibiotiques ou antiviraux.
+Ponction, antibiotiques. | Bronchodilatateurs, oxygène. | Antibiotiques ou antiviraux. | Drainage thoracique.
+Ponction, antibiotiques. | Bronchodilatateurs, oxygène. | Traitement de la cause.
+Ponction, antibiotiques. | Chirurgie, chimiothérapie.
+Ponction, antibiotiques. | Chirurgie, chimiothérapie. | Drainage thoracique.
+Ponction, antibiotiques. | Drainage thoracique.
+Ponction, antibiotiques. | Surveillance ou biopsie.
+Ponction, antibiotiques. | Surveillance ou biopsie. | Traitement de la cause.
+Ponction, antibiotiques. | Traitement de la cause.
+Surveillance ou biopsie.
+Surveillance ou biopsie. | Antibiotiques, repos.
+Surveillance ou biopsie. | Drainage thoracique.
+Surveillance ou biopsie. | Traitement de la cause.
+Traitement de la cause.
+Traitement de la cause. | Antibiotiques, repos.
